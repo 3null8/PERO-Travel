@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Путешествуй PERO TRAVEL</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container1">
+        <header class="hero-section">
+            <div class="container2 header-container">
+                <nav class="navbar">
+                    <a href=""><img src="./img/logo_white.png" alt=""></a>
+                    <ul class="nav-links">
+                        <li><a href="#hero">Главная</a></li>
+                        <li><a href="#popular-excursions">Экскурсии</a></li>
+                        <li><a href="#about-us-section">О нас</a></li>
+                        <li><a href="#contacts">Контакты</a></li>
+                    </ul>
+                    <div class="burger-menu" id="burger-menu">
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                    </div>
+                </nav>
+                <div class="hero-content" id="hero">
+                    <h1>ПУТЕШЕСТВУЙ <br>PERO Travel</h1>
+                    <a href="#" class="btn primary-btn">К экскурсиям</a>
+                </div>
+            </div>
+        </header>
+
+        <section class="popular-excursions" id="popular-excursions">
+            <div class="container2">
+                <div class="flex">
+                    <div class="felxbox1">
+                        <h3>Популярные экскурсии</h3>
+                    </div>
+                    <div class="flexbox2">
+                        <a id="see-all" href="#">Смотреть все</a>
+                    </div>
+                </div>
+
+                <div class="carousel-inner new-carousel">
+                    <div class="carousel-track">
+                        <div class="card">
+                            <img class="img-pop1" src="./img/popular1.png" alt="Экскурсия 1">
+                            <div class="info">
+                                <h5>Автобусный тур</h5>
+                                <h4>Обзорная по Сочи</h4>
+                                <h6>6 часов — 618 ₽</h6>
+                                <p>Приглашаем вас на экскурсию
+                                    "Обзорная по Большому Сочи":
+                                    Экскурсия начнется с подъёма на гору Большой Ахун - это высшая точка (665 метров) на
+                                    побережьи Сочи. На вершине горы Большой Ахун есть смотровая башня, построенная в
+                                    1935-36 годах по проекту архитектора С. И. Воробьева...</p>
+                                <button class="btn primary-btn">Подробнее</button>
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <img class="img-pop2" src="./img/popular2.png" alt="Экскурсия 2">
+                            <div class="info">
+                                <h5>Конный тур</h5>
+                                <h4>Конные прогулки</h4>
+                                <h6>1,5 часа — 1 809 ₽</h6>
+                                <p>Конные прогулки проходят в Лазурной долине. С долины открывается красивый вид на
+                                    море, горы и лес. На всем пути следования экскурсии вас будут сопровождать опытные
+                                    инструктора. Катание на лошадях или иппотерапия очень полезна для детей и
+                                    взрослых...</p>
+                                <button class="btn primary-btn">Подробнее</button>
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <img class="img-pop3" src="./img/popular3.png" alt="Экскурсия 3">
+                            <div class="info">
+                                <h5>Квадротур</h5>
+                                <h4>Пасть дракона</h4>
+                                <h6>2,5 часа — 3 515 ₽</h6>
+                                <p>Маршрут на Квадроциклах проходит по горной реке Мзымта вдоль белых скал и самшитовый
+                                    лес к водопаду Глубокий Яр или "Пасть Дракона" (экскурсионное название).
+                                    Высота водопада 41,5 метр - это один из самых высоких водопадов Большого Сочи...</p>
+                                <button class="btn primary-btn">Подробнее</button>
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <img class="img-pop4" src="./img/popular4.png" alt="Экскурсия 4">
+                            <div class="info">
+                                <h5>Автобусный тур</h5>
+                                <h4>Женский монастырь</h4>
+                                <h6>4 часа — 618 ₽</h6>
+                                <p>Троице - Георгиевский женский монастырь расположен в селе Лесное в живописном месте,
+                                    в котором гармонично сочетаются красота природы и красота архитектуры сотворенная
+                                    руками человека. Это удивительное место расположено совсем недалеко от Чёрного моря
+                                    - всего в 20 километрах</p>
+                                <button class="btn primary-btn">Подробнее</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-ctrl">
+                    <button class="prev-btn">&lt;</button>
+                    <button class="next-btn">&gt;</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-us-section" id="about-us-section">
+            <div class="container">
+                <div class="about-us-box">
+                    <h4>О нас</h4>
+                    <p>PeroTravel - Первый онлайн-сервис по бронированию экскурсий без очередей и операторов. Lorem
+                        ipsum
+                        dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                        dolore
+                        magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+                        ex
+                        ea commodo consequat.</p>
+
+                    <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium,
+                        totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae
+                        dicta sunt explicabo.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="type-section">
+            <div class="excursion-types-grid">
+                <div class="type-item" id="item1">
+                    <div class="icon-wrapper">
+                        <img src="./img/5.jpg" alt="Автобус">
+                    </div>
+                    <div class="text-content">
+                        <h4>Автобусный тур</h4>
+                        <p>Один из самых насыщенных впечатлениями, доступных по цене и популярных видов отдыха. Во время
+                            одной поездки можно посмотреть достопримечательности сразу нескольких городов, причем
+                            обойдется это едва ли не в разы дешевле классического экскурсионного тура с ночевками в
+                            отелях.
+                        </p>
+                    </div>
+                </div>
+                <div class="type-item" id="item2">
+                    <div class="icon-wrapper">
+                        <img src="./img/5 (1).jpg" alt="Поход">
+                    </div>
+                    <div class="text-content">
+                        <h4>Поход</h4>
+                        <p>Это путешествие на автомобилях высокой проходимости с преодолением естественных препятствий,
+                            это экстремальный вид спорта и отдыха, представляющий собой прохождение туристического
+                            маршрута по бездорожью на автомобилях.</p>
+                    </div>
+                </div>
+                <div class="type-item" id="item2">
+                    <div class="icon-wrapper">
+                        <img src="./img/5 (2).jpg" alt="Сплав">
+                    </div>
+                    <div class="text-content">
+                        <h4>Сплав</h4>
+                        <p>Это то же, что круиз на лайнере или прогулка на пароме, только на яхте больше свободы,
+                            размеры судна в разы меньше, нет назойливой команды, можно самостоятельно почувствовать себя
+                            капитаном, постоять за штурвалом. Именно здесь вы почувствуете величайшие просторы Черногор
+                            моря.</p>
+                    </div>
+                </div>
+                <div class="type-item" id="item2">
+                    <div class="icon-wrapper">
+                        <img src="./img/5 (3).jpg" alt="Кемпинг">
+                    </div>
+                    <div class="text-content">
+                        <h4>Кемпинг</h4>
+                        <p>Это экстремально-спортивный вид отдыха, который заключается в преодолении каньонов
+                            (обводненных или нет) при помощи альпинистского и иного снаряжения, а иногда и вброд, но без
+                            лодок или иных плавсредств.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="center-btn" id="item2">
+                <p class="excursion-description">
+                    Выбирайте на нашем сайте экскурсию, которая подходит именно вам и записывайтесь онлайн без
+                    очередей, просто и быстро!
+                </p>
+                <a href="#excursions" class="btn primary-btn">К экскурсиям</a>
+            </div>
+        </section>
+
+        <section class="gallery-section">
+            <div class="container gallery-container">
+                <h3>Галерея</h3>
+                <div class="gallery">
+                    <img class="gal-1" id="gal-1" src="./img/1.png" alt="Галерея 1">
+                    <img class="gal-2" id="gal-2" src="./img/2.png" alt="Галерея 2">
+                    <img class="gal-2" id="gal-3" src="./img/3.png" alt="Галерея 3">
+                    <img class="gal-2" id="gal-4" src="./img/4.png" alt="Галерея 4">
+                    <img class="gal-2" id="gal-5" src="./img/5.png" alt="Галерея 5">
+                    <img class="gal-2" id="gal-6" src="./img/6.png" alt="Галерея 6">
+                    <img class="gal-2" id="gal-7" src="./img/7.png" alt="Галерея 7">
+                    <img class="gal-2" id="gal-8" src="./img/8.png" alt="Галерея 8">
+                </div>
+            </div>
+        </section>
+
+        <section class="reviews-section">
+            <div class="container">
+                <div class="flex">
+                    <div class="flexbox1">
+                        <h3>Отзывы</h3>
+                    </div>
+                    <div class="flexbox2">
+                        <a href="#" id="see-all">Смотреть все</a>
+                    </div>
+                </div>
+
+                <div class="reviews-carousel-wrapper">
+                    <div class="reviews-carousel">
+                        <div class="review-card">
+                            <div class="review-content">
+                                <div class="person-info">
+                                    <h4>Иван Иванов, 25 лет</h4>
+                                </div>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                                    incididunt. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi
+                                    ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
+                                    voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
+                                    cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est
+                                    laborum.</p>
+                                <div class="quote-icon">
+                                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M7 11H12V16H7V11ZM14 11H19V16H14V11ZM7 4V9H2V4H7ZM14 4V9H9V4H14ZM2 18H7V23H2V18ZM9 18H14V23H9V18ZM19 18H24V23H19V18Z"
+                                            fill="#ffcc00">
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="review-image-placeholder">
+                                <img src="./img/person1.png" alt="Отзыв Ивана Иванова">
+                            </div>
+                        </div>
+
+                        <div class="review-card">
+                            <div class="review-content">
+                                <div class="person-info">
+                                    <h4>Мария Петрова, 30 лет</h4>
+                                </div>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                                    incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+                                    exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute
+                                    irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+                                    pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia
+                                    deserunt mollit anim id est laborum.</p>
+                                <div class="quote-icon">
+                                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M7 11H12V16H7V11ZM14 11H19V16H14V11ZM7 4V9H2V4H7ZM14 4V9H9V4H14ZM2 18H7V23H2V18ZM9 18H14V23H9V18ZM19 18H24V23H19V18Z"
+                                            fill="#ffcc00" />
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="review-image-placeholder">
+                                <img src="./img/person2.png" alt="Отзыв Марии Петровой">
+                            </div>
+                        </div>
+
+                        <div class="review-card">
+                            <div class="review-content">
+                                <div class="person-info">
+                                    <h4>Алексей Сидоров, 40 лет</h4>
+                                </div>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                                    incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+                                    exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute
+                                    irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+                                    pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia
+                                    deserunt mollit anim id est laborum.</p>
+                                <div class="quote-icon">
+                                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M7 11H12V16H7V11ZM14 11H19V16H14V11ZM7 4V9H2V4H7ZM14 4V9H9V4H14ZM2 18H7V23H2V18ZM9 18H14V23H9V18ZM19 18H24V23H19V18Z"
+                                            fill="#ffcc00" />
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="review-image-placeholder">
+                                <img src="./img/person2.png" alt="Отзыв Алексея Сидорова">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reviews-navigation">
+                    <button class="nav-arrow prev-review">&lt;</button>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar"></div>
+                    </div>
+                    <button class="nav-arrow next-review">&gt;</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-form-section">
+            <div class="contact-form-background">
+                <img src="./img/contact_bg.png" alt="Фоновое изображение леса">
+            </div>
+            <div class="container contact-form-container">
+                <div class="contact-form-box">
+                    <h4>Остались вопросы?</h4>
+                    <p>Оставьте заявку и мы ответим</p>
+                    <form id="contactForm" method="post">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Имя" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="Телефон" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Почта" required>
+                        </div>
+                        <button type="submit" class="btn primary-btn submit-btn">Оставить заявку</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <footer class="main-footer" id="contacts">
+            <div class="container footer-content">
+                <div class="footer-logo">
+                    <a href="#"><img src="./img/logo_white.png" alt="Pero Travel Logo"></a>
+                </div>
+                <div class="footer-nav">
+                    <ul>
+                        <li id="p-footer"><a href="#popular-excursions">Главная</a></li>
+                        <li id="p-footer"><a href="#popular-excursions">Экскурсии</a></li>
+                        <li id="p-footer"><a href="#about-us-section">О нас</a></li>
+                        <li id="p-footer"><a href="#contacts">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact-info">
+                    <p id="p-footer"><img src="./img/whatsapp.svg" alt="Телефон"> +7 964 944 18 74</p>
+                    <p id="p-footer"><img src="./img/tg.svg" alt="Телефон"> +7 938 189 88 78</p>
+                    <p id="p-footer"><img src="./img/tg.svg" alt="Telegram"> Телеграм-Бот PeroTravel</p>
+                </div>
+                <div class="footer-social-info">
+                    <p id="p-footer"><img src="./img/gmail.svg" alt="Email">official@perotravel.ru</p>
+                    <div class="social-icons">
+                        <a href="#"><img src="./img/vk.svg" alt="ВКонтакте"></a>
+                        <a href="#"><img src="./img/inst.svg" alt="Facebook"></a>
+                        <a href="#"><img src="./img/fcbook.svg" alt=""></a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
